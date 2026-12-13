@@ -1,6 +1,30 @@
-# ND230 Introduction to Machine Learning with TensorFlow Nanodegree Program
-## Courses: Supervised Learning and Deep Learning
+# 🌸 Deep Learning Image Classifier
 
-Projects and exercises for the Udacity Intro to Machine Learning with TensorFlow course.
+A deep learning image classification project built with **Python** and **TensorFlow**, implementing data preprocessing, transfer learning, model training, and inference pipelines.
 
- <a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/4.0/">Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License</a>. Please refer to [Udacity Terms of Service](https://www.udacity.com/legal) for further information.
+> Developed as part of the **Udacity Introduction to Machine Learning with TensorFlow** Nanodegree program.
+
+---
+
+## ✨ Key Features
+- **Image Preprocessing & Augmentation:** Resizing, normalization, and batching pipelines for training and validation datasets.
+- **Transfer Learning:** Leverages pre-trained deep convolutional neural networks fine-tuned for multi-class image classification.
+- **Training & Evaluation:** Tracks training/validation loss and accuracy metrics to prevent overfitting and optimize generalization.
+- **Prediction Pipeline:** Classifies unseen images and outputs top predicted classes with confidence probabilities.
+
+---
+
+## 🛠️ Tech Stack
+- **Language:** Python
+- **Deep Learning:** TensorFlow / Keras
+- **Data & Visualization:** NumPy, Matplotlib, Pandas
+
+---
+
+## 📂 Repository Structure
+```text
+├── projects/                   # Capstone Image Classifier project & notebooks/scripts
+├── lessons/intro-to-tensorflow # Coursework exercises & TensorFlow fundamentals
+├── requirements.txt            # Python dependencies
+├── Dockerfile                  # Containerization setup
+└── compose.yaml                # Docker Compose configuration
